@@ -13,7 +13,6 @@
 ---
 
 ## ⚡ ইনস্টল
-> `YOUR_USERNAME` এর জায়গায় নিজের GitHub ইউজারনেম দিন।
 
 ```bash
 pkg update -y
