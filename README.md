@@ -18,7 +18,7 @@
 pkg update -y
 pkg install git -y
 git clone https://github.com/sayanrhustan/Termux-Setup-Command-s-.git
-cd termux-basic-setup
+cd Termux-Setup-Command-s-
 bash setup.sh
 ```
 
