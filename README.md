@@ -18,7 +18,7 @@
 ```bash
 pkg update -y
 pkg install git -y
-git clone https://github.com/YOUR_USERNAME/termux-basic-setup
+git clone https://github.com/sayanrhustan/Termux-Setup-Command-s-.git
 cd termux-basic-setup
 bash setup.sh
 ```
